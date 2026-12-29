@@ -1,10 +1,10 @@
 {
-  "version": "1.0.5",
-  "releaseDate": "2026-10-26T14:12:00Z",
-  "downloadUrl": "https://github.com/Yousof98/SmartGet-Releases/releases/download/v1.0.5/SmartGet.exe",
-  "sha256": "2b278ba1d7064b216bba462d0496e370fbaef041f441a0a20e6fdc69ab6ff53a",
-  "fileSizeBytes": 69789975,
-  "titleAr": "تحديث جديد للمُحمّل الذكي v1.0.5",
-  "changelogAr": "• دعم تحميل المجلدات المضغوطة بالبث المباشر (Chunked Streams) من FileBrowser وسيرفرات الويب.\n• إصلاح مشكلة «الملف المضغوط تالف أو ناقص» عند التحميل المباشر.\n• دعم الروابط المنتهية بشرطة مائلة.\n• إضافة ميزة التحديث التلقائي الذكي وتثبيته بنقرة واحدة.",
+  "version": "1.0.6",
+  "releaseDate": "2026-12-29T12:31:34Z",
+  "downloadUrl": "https://github.com/Yousof98/SmartGet-Releases/releases/download/v1.0.6/SmartGet.exe",
+  "sha256": "a28e53d671f56ea5b87434bbe0f0974b94bd94aec4efdc80d4631a094ad98975",
+  "fileSizeBytes": 70559847,
+  "titleAr": "تحديث جديد للمُحمّل الذكي v1.0.6",
+  "changelogAr": "• دعم تحميل ملفات .torrent وروابط magnet عبر MonoTorrent.\n• إصلاحات أمنية شاملة لنظام التحديث التلقائي والتحقق من SHA-256.\n• إصلاحات تزامن محرك التحميل وسرقة العمل وفك الضغط والواجهات.",
   "isCritical": false
 }
